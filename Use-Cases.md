@@ -4,12 +4,15 @@ Ich habe mich für folgende Use Cases entschieden:
 
 ### Registrieren & Anmelden
 _Mitarbeiter können sich auf der Webseite mit ihrem Vorname, Nachname, Benutzername und Passwort registrieren und sich mit dem Benutzername und Passwort anmelden._
-Über ein Registrierungsformular können sich die Mitarbeiter für die Webseite registrieren und sich als User im JSON Server hinzufügen. Dieses Formular wird bevor es gesendet wird von der React App validiert (auch geschaut, ob der Username schon existiert). Da ich bisher noch nie mit Authentifikation von JSON Server gearbeitet habe, habe ich mich entschieden keine echte Authentifikation zu verwenden. Stattdessen wird nach dem Anmelden auf der Webseite der User in einem State gespeichert. Um den User dort abzuspeichern wird nach dem absenden des Anmeldeformulars alle User gefetcht, durch den User Name den User herausgefiltert und überprüft, ob das Passwort stimmt. Somit ist die Webseite natürlich alles andere als sicher, aber wenn man die Webseite "normal" verwendet funktioniert sie.
+
+Über ein Registrierungsformular können sich die Mitarbeiter für die Webseite registrieren und sich als User im JSON Server hinzufügen. Dieses Formular wird bevor es gesendet wird von der React App validiert (auch geschaut, ob der Username schon existiert). Für die Authentifizierung des JSON Servers habe ich [json-server-auth](https://www.npmjs.com/package/json-server-auth) verwendet.
 
 ### Verwaltung für Anmelden von Business Trips
 _Angemeldete User können sich für Trips Anmelden und ihre Anmeldungen verwalten. Sie können dabei auswählen in welchen Meetings sie dabei sind._
 
-
+Als angemeldeter User kann man sich für Business Trips über ein Formular anmelden und im Tab "Anmeldungen" diese Verwalten. Dort kann man 
 
 ### Verwaltung für Business Trips
 _Admin User können Business Trips und die dazugehörende Meetings hinzufügen, bearbeiten und löschen._
+
+Wenn im User das Attribut accountType den Wert "admin" enthält kann der User  Meetings über Formulare hinzufügen, bearbeiten und löschen. AccountType ist normalerweise als "user" definiert und kann nur in db.json zu "admin" geändert werden.
