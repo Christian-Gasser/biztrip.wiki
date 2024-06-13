@@ -1,1 +1,1 @@
-#Welcome to the biztrip wiki!
+# Dokumentation Abschlussprojekt Modul 293 "biztrip"
