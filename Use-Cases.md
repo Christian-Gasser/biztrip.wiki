@@ -13,6 +13,6 @@ _Angemeldete User können sich für Trips Anmelden und ihre Anmeldungen verwalte
 Als angemeldeter User kann man sich für Business Trips über ein Formular anmelden und im Tab "Anmeldungen" diese Verwalten. Dort kann man 
 
 ### Verwaltung für Business Trips
-_Admin User können Business Trips und die dazugehörende Meetings hinzufügen, bearbeiten und löschen._
+_Publisher User können Business Trips und die dazugehörende Meetings hinzufügen, bearbeiten und löschen._
 
-Wenn im User das Attribut accountType den Wert "admin" enthält kann der User  Meetings über Formulare hinzufügen, bearbeiten und löschen. AccountType ist normalerweise als "user" definiert und kann nur in db.json zu "admin" geändert werden.
+Wenn der User über einen Button die Pusblisher Role anfordert wird ihm das Attribut isPublisher den Wert _true_ zugeordnet. Dann kann der User  Meetings über Formulare hinzufügen, bearbeiten und löschen. isPublisher ist normalerweise als _false_ definiert und kann nur in db.json zu "admin" geändert werden.
