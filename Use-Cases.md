@@ -7,7 +7,7 @@ _Mitarbeiter können sich auf der Webseite mit ihrem Vorname, Nachname, Benutzer
 
 Über ein Registrierungsformular können sich die Mitarbeiter für die Webseite registrieren und sich als User im JSON Server hinzufügen. Dieses Formular wird bevor es gesendet wird von der React App validiert (auch geschaut, ob der Username schon existiert). Für die Authentifizierung des JSON Servers habe ich [json-server-auth](https://www.npmjs.com/package/json-server-auth) verwendet.
 
-### Verwaltung für Anmelden von Business Trips
+### Verwaltung von Anmeldungen für Business Trips
 _Angemeldete User können sich für Trips Anmelden und ihre Anmeldungen verwalten. Sie können dabei auswählen in welchen Meetings sie dabei sind._
 
 Als angemeldeter User kann man sich für Business Trips über ein Formular anmelden und im Tab "Anmeldungen" diese Verwalten. Dort kann man 
