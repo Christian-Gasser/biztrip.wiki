@@ -10,7 +10,7 @@ _Mitarbeiter können sich auf der Webseite mit ihrem Vorname, Nachname, Benutzer
 ### Verwaltung von Anmeldungen für Business Trips
 _Angemeldete User können sich für Trips Anmelden und ihre Anmeldungen verwalten. Sie können dabei auswählen in welchen Meetings sie dabei sind._
 
-Als angemeldeter User kann man sich für Business Trips über ein Formular anmelden und im Tab "Anmeldungen" diese Verwalten. Dort kann man mit Formulare die Anmeldungen bearbeiten und löschen.
+Als angemeldeter User kann man sich für Business Trips über ein Formular anmelden und im Tab "Bookings" diese Verwalten. Dort kann man mit Formulare die Anmeldungen bearbeiten und löschen.
 
 ### Verwaltung für Business Trips
 _Publisher User können Business Trips und die dazugehörende Meetings hinzufügen, bearbeiten und löschen._
