@@ -15,4 +15,4 @@ Als angemeldeter User kann man sich für Business Trips über ein Formular anmel
 ### Verwaltung für Business Trips
 _Publisher User können Business Trips und die dazugehörende Meetings hinzufügen, bearbeiten und löschen._
 
-Wenn der User über einen Button die Pusblisher Role anfordert wird ihm das Attribut isPublisher den Wert _true_ zugeordnet. Dann kann der User  Meetings über Formulare hinzufügen, bearbeiten und löschen. isPublisher ist normalerweise als _false_ definiert und kann nur dur einen RequestPubisher-Button zu _true_ geändert werden.
+Wenn der User über einen Button die Pusblisher Role anfordert wird ihm das Attribut isPublisher den Wert _true_ zugeordnet. Dann kann der User  Meetings über Formulare hinzufügen, bearbeiten und löschen. isPublisher ist normalerweise als _false_ definiert und kann durch einen RequestPubisher-Button zu _true_ geändert werden.
