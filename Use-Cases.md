@@ -5,7 +5,7 @@ Ich habe mich für folgende Use Cases entschieden:
 ### Registrieren & Anmelden
 _Mitarbeiter können sich auf der Webseite mit ihrem Vorname, Nachname, Benutzername und Passwort registrieren und sich mit dem Benutzername und Passwort anmelden._
 
-Über ein Registrierungsformular können sich die Mitarbeiter für die Webseite registrieren und sich als User im JSON Server hinzufügen. Dieses Formular wird bevor es gesendet wird von der React App validiert (auch geschaut, ob der Username schon existiert). Für die Authentifizierung des JSON Servers habe ich [json-server-auth](https://www.npmjs.com/package/json-server-auth) verwendet.
+Über ein Registrierungsformular können sich die Mitarbeiter für die Webseite registrieren und sich als User im JSON Server hinzufügen. Dieses Formular wird bevor es gesendet wird von der React App validiert. Für die Authentifizierung des JSON Servers habe ich [json-server-auth](https://www.npmjs.com/package/json-server-auth) verwendet.
 
 ### Verwaltung von Anmeldungen für Business Trips
 _Angemeldete User können sich für Trips Anmelden und ihre Anmeldungen verwalten. Sie können dabei auswählen in welchen Meetings sie dabei sind._
